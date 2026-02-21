@@ -1,0 +1,28 @@
+{
+  "name": "nodejs_backend_master",
+  "version": "1.0.0",
+  "description": "이 프로젝트는 **\"기술 리더(Tech Lead)로서 프로젝트를 장악하며 AI를 부리는 최적의 전략\"**을 실천하며 배우는 Node.js & Express 백엔드 마스터 과정입니다.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MacTechIN/NodeJS_Backend_book.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MacTechIN/NodeJS_Backend_book/issues"
+  },
+  "homepage": "https://github.com/MacTechIN/NodeJS_Backend_book#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
