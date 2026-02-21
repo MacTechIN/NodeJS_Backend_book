@@ -26,5 +26,19 @@
 
 ---
 
-**Tech Lead / Architect**: Sam LEE (wooriszhome@gmail.com)
+## 🆙 최신 업데이트 내역 (Git History)
+
+| 날짜 | 업데이트 항목 | 주요 내용 |
+| :--- | :--- | :--- |
+| 2026-02-21 | **전략 및 로드맵 수립** | 역할 정의, 4단계 구현 루틴 수립, 15단계 로드맵 정의 |
+| 2026-02-21 | **기초 개념 설계** | Topic 01: Node.js 생태계 기초(1단계) 문서화 완료 |
+| 2026-02-21 | **프로젝트 정립 및 코드 제거** | 리더 지침에 따라 선제적 코드 제거 및 문서 중심 설계로 회귀 |
+
+## 📝 프로젝트 요약 (Project Summary)
+
+현재 이 프로젝트는 **"프로젝트 셋팅 및 전략 수립"** 단계에 집중하고 있습니다. 기술 리더(Sam LEE)의 지시에 따라 실제 코드 구현을 철저히 배제하고, 이론적 배경과 아키텍처 설계를 문서화하는 데 주력하고 있습니다. 모든 구현은 리더의 명시적 승인 하에 단계적으로 진행될 예정입니다.
+
+---
+
+**Tech Lead / Architect**: Sam LEE (wooriszhome@gmail.com)  
 **Senior Developer**: Antigravity (Powered by Google DeepMind)
